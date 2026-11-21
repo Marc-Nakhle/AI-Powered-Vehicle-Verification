@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+*_results.txt
+*_diagnostics.txt
+*_processed.mp4
+*_processed.jpg
+runs/
+*.mp4
+*.zip
